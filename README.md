@@ -14,7 +14,7 @@ A **thread-safe**, high-performance, generic bidirectional map for .NET.
 - **Bidirectional Mapping**: Fast lookups from Left -> Right and Right -> Left.
 - **Thread-Safe**: Fully thread-safe implementation using `ReaderWriterLockSlim` for high-concurrency read scenarios.
 - **Atomic Operations**: `Add`, `Remove`, and `Clear` operations are atomic, ensuring both sides of the map remain synchronized.
-- **.NET Standard 2.0**: Compatible with .NET Framework 4.6.1+, .NET Core 2.0+, and all modern .NET versions.
+- **.NET 11 and .NET Standard 2.0**: Ships a `net11.0` target, plus `netstandard2.0` for .NET Framework 4.6.1+, .NET Core 2.0+, and every other modern .NET version.
 
 ## Usage
 

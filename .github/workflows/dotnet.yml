@@ -21,7 +21,9 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v5
       with:
-        dotnet-version: 10.0.x
+        dotnet-version: |
+          10.0.x
+          11.0.x
 
     - name: Restore dependencies
       run: dotnet restore BiMap.sln
@@ -62,7 +64,7 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v5
       with:
-        dotnet-version: 10.0.x
+        dotnet-version: 11.0.x
 
     # Kept immediately before the push on purpose: the key nuget.org hands back
     # is valid for one hour, and each OIDC token buys exactly one key.
